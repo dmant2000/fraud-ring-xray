@@ -19,6 +19,8 @@ Captions and timings below are generated from `data/case.json`, so they match th
 
 ## Recording it
 
+A finished video is in `fraud-ring-xray-45s.mp4`. Use these steps only to record your own version.
+
 1. Open `index.html` in Chrome on a 1920×1080 display (or set the OBS canvas to 1920×1080, 60 fps).
 2. Start the screen recorder, then press **R** or click **Record mode**. Controls hide, the page goes full screen, and the opening frame holds for 6 seconds.
 3. Trim that hold and Chrome’s “press Esc” notice from the start. The story then runs exactly 45 seconds.

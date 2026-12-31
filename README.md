@@ -2,6 +2,8 @@
 
 An animated, interactive map of the scheme alleged in *United States v. Alex Nain Saab Moran et al.*, No. 26-CR-20020 (S.D. Fla.). Open `index.html` in a browser; there is no server or install.
 
+**[Watch or download the 45-second video](launch/fraud-ring-xray-45s.mp4)** (MP4, 1920×1080, no audio)
+
 **These are allegations.** Walid Badih El Hage is presumed innocent. Alex Saab pleaded guilty on Sept. 15, 2026 to conspiracy to launder monetary instruments. Status is as of Dec. 31, 2026; check for updates before publishing.
 
 ## Files
@@ -13,7 +15,7 @@ An animated, interactive map of the scheme alleged in *United States v. Alex Nai
 | `data/sources/` | Indictment PDF and saved text of all four documents |
 | `src/app.html` | App template |
 | `validate.mjs`, `build.mjs` | Source checks and build (Node 18+, no packages) |
-| `launch/` | Video storyboard |
+| `launch/` | 45-second video and its storyboard |
 
 ## Controls
 
